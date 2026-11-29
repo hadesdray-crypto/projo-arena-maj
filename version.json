@@ -1,9 +1,13 @@
 {
-  "code": 31,
-  "nom": "1.31",
+  "code": 32,
+  "nom": "1.32",
   "apk": "https://raw.githubusercontent.com/hadesdray-crypto/projo-arena-maj/main/projo-arena.apk",
   "changements": [
-    "Une seule icône pour l'application : la deuxième icône (« Projo Récepteur ») est supprimée. Le mode récepteur reste accessible depuis l'application, et se lance tout seul sur un projecteur ou une télé Android.",
-    "Rien d'autre n'est modifié."
+    "Noël : 10 décors animés en haut de l'onglet Images (neige, Père Noël en traîneau, sapin illuminé, guirlandes, bonhomme de neige, ombre du Père Noël pour une fenêtre, Joyeux Noël, pluie de cadeaux, cheminée, et un spectacle qui enchaîne tout).",
+    "Nouvel onglet Cubes 3D : projette sur des cubes en papier blanc. Chaque face visible s'anime en vraie perspective : paquet cadeau, cadeau magique, Père Noël, bonhomme de neige, renne, lutin, lanterne, sapin, glace, aquarium, feu, arc-en-ciel, ciel étoilé, dé, lettres, ta photo.",
+    "Placement des cubes avec une photo : l'appli trouve les cubes toute seule, et chaque coin touché s'accroche au coin exact. Ou à la main : faces en couleur sur les vrais cubes, réglage fin, grand écran.",
+    "Patron de cube à imprimer (A4), écrire un mot avec une lettre par cube, lancer de dés géants.",
+    "Écran plus simple : outils sur une seule ligne avec icônes (Déformer, Cadrer, Contour, Annuler, Plein écran, Profils, Jeux), beaucoup plus de place pour les réglages, la ligne lumineuse est dans l'onglet Forme, la version est affichée dans Projecteur.",
+    "Tes réglages et tes profils sont gardés."
   ]
 }

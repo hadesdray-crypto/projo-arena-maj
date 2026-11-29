@@ -1,13 +1,12 @@
 {
-  "code": 32,
-  "nom": "1.32",
+  "code": 33,
+  "nom": "1.33",
   "apk": "https://raw.githubusercontent.com/hadesdray-crypto/projo-arena-maj/main/projo-arena.apk",
   "changements": [
-    "Noël : 10 décors animés en haut de l'onglet Images (neige, Père Noël en traîneau, sapin illuminé, guirlandes, bonhomme de neige, ombre du Père Noël pour une fenêtre, Joyeux Noël, pluie de cadeaux, cheminée, et un spectacle qui enchaîne tout).",
-    "Nouvel onglet Cubes 3D : projette sur des cubes en papier blanc. Chaque face visible s'anime en vraie perspective : paquet cadeau, cadeau magique, Père Noël, bonhomme de neige, renne, lutin, lanterne, sapin, glace, aquarium, feu, arc-en-ciel, ciel étoilé, dé, lettres, ta photo.",
-    "Placement des cubes avec une photo : l'appli trouve les cubes toute seule, et chaque coin touché s'accroche au coin exact. Ou à la main : faces en couleur sur les vrais cubes, réglage fin, grand écran.",
-    "Patron de cube à imprimer (A4), écrire un mot avec une lettre par cube, lancer de dés géants.",
-    "Écran plus simple : outils sur une seule ligne avec icônes (Déformer, Cadrer, Contour, Annuler, Plein écran, Profils, Jeux), beaucoup plus de place pour les réglages, la ligne lumineuse est dans l'onglet Forme, la version est affichée dans Projecteur.",
-    "Tes réglages et tes profils sont gardés."
+    "Cubes 3D devient Volumes : cube, pavé couché, pavé debout, cube vu de face, une seule face (carré ou rectangle), pyramide, cylindre (boîte ronde) et cône (sapin en papier). Tous les coins se tirent : un cube devient un pavé ou un rectangle.",
+    "7 matières pour habiller les volumes : bois, pierre, brique, métal, marbre, or, carton. Les habillages sont rangés par famille (Noël, décors animés, matières, jeux).",
+    "Nouveau jeu Aquarium : lâche de la nourriture, les poissons viennent manger, grossissent et réclament quand ils ont faim.",
+    "Aquarium avec la caméra : pose le téléphone face à la pièce. Il voit les gens devant le mur : les poissons fuient quand on arrive vite et viennent voir quand on reste immobile.",
+    "Téléphones manettes : sur les autres téléphones, Jeux puis « devient une manette ». Chacun vise avec son téléphone, nourrit avec le gros bouton, secoue pour taper sur la vitre, et sent une vibration quand son poisson mange."
   ]
 }

@@ -1,12 +1,20 @@
 {
-  "code": 34,
-  "nom": "1.34",
+  "code": 35,
+  "nom": "1.35",
   "apk": "https://raw.githubusercontent.com/hadesdray-crypto/projo-arena-maj/main/projo-arena.apk",
   "changements": [
-    "Autant de volumes que tu veux : cubes, carrés, rectangles, pavés, pyramides, cylindres, cônes. Ils se rangent tout seuls en grille et rapetissent quand il y en a beaucoup.",
-    "Nouveau décor Vivarium : un lézard se promène d'une face à l'autre, sous un couvercle grillagé.",
-    "10 papiers cadeaux animés : rayé, à pois, étoilé, sapins, flocons, kraft, arc-en-ciel, écossais, brillant, cœurs. Chacun a son ruban, son nœud et un reflet qui passe.",
-    "Appli plus fine : boutons et points plus petits, titres plus élégants, tout reste aussi simple.",
-    "Bluetooth près ou loin : l'aquarium sent quand une manette s'approche du mur. Son anneau brille et les poissons viennent vers elle. Android demande l'accès « appareils à proximité » une seule fois."
+    "Habillages en petites images : tu vois le cadeau, le vivarium ou le bois avant de toucher.",
+    "Pages plus courtes : les explications sont dans les petits « ? » des titres.",
+    "Interrupteurs à la place des boutons « oui / non ».",
+    "Premier lancement : le spectacle de Noël démarre tout de suite.",
+    "Onglets toujours lisibles, même en très gros texte ; chaque curseur affiche sa valeur.",
+    "Tablette couchée : réglages sur la moitié de l'écran, boutons plus grands.",
+    "Soirées : un geste remet tout le montage, avec plein écran, aquarium et musique.",
+    "Projection programmée : début et fin à l'heure choisie (appli ouverte, sur secteur).",
+    "Code à flasher : les autres téléphones deviennent des manettes dans leur navigateur, sans rien installer.",
+    "Musique de Noël douce, fabriquée par l'appli (Vive le vent, Douce nuit…), avec volume.",
+    "Aquarium : chaque enfant adopte un poisson à son prénom, tableau « Qui a le mieux nourri ? ».",
+    "Mur coloré et luminosité : retrouve de vrais blancs sur un mur crème, bleuté ou rosé.",
+    "Animation calme : le téléphone chauffe moins pendant les longues soirées."
   ]
 }

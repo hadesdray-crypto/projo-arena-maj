@@ -1,20 +1,12 @@
 {
-  "code": 35,
-  "nom": "1.35",
+  "code": 36,
+  "nom": "1.36",
   "apk": "https://raw.githubusercontent.com/hadesdray-crypto/projo-arena-maj/main/projo-arena.apk",
   "changements": [
-    "Habillages en petites images : tu vois le cadeau, le vivarium ou le bois avant de toucher.",
-    "Pages plus courtes : les explications sont dans les petits « ? » des titres.",
-    "Interrupteurs à la place des boutons « oui / non ».",
-    "Premier lancement : le spectacle de Noël démarre tout de suite.",
-    "Onglets toujours lisibles, même en très gros texte ; chaque curseur affiche sa valeur.",
-    "Tablette couchée : réglages sur la moitié de l'écran, boutons plus grands.",
-    "Soirées : un geste remet tout le montage, avec plein écran, aquarium et musique.",
-    "Projection programmée : début et fin à l'heure choisie (appli ouverte, sur secteur).",
-    "Code à flasher : les autres téléphones deviennent des manettes dans leur navigateur, sans rien installer.",
-    "Musique de Noël douce, fabriquée par l'appli (Vive le vent, Douce nuit…), avec volume.",
-    "Aquarium : chaque enfant adopte un poisson à son prénom, tableau « Qui a le mieux nourri ? ».",
-    "Mur coloré et luminosité : retrouve de vrais blancs sur un mur crème, bleuté ou rosé.",
-    "Animation calme : le téléphone chauffe moins pendant les longues soirées."
+    "Mon clone 3D : une tête en relief faite avec tes photos (face, deux profils, et en plus deux trois quarts). Elle tourne un peu, ouvre la bouche et cligne des yeux.",
+    "Six têtes enregistrées, chacune avec son nom. Les photos restent dans le téléphone.",
+    "Sur chaque photo, l'appli place les points toute seule ; tu les corriges du doigt avec une loupe.",
+    "Faire parler : automatique, micro en direct (tu parles, la bouche suit) ou tes phrases enregistrées (12 places).",
+    "Dix personnages qui parlent : Père Noël, Mère Noël, lutin, bonhomme de neige, robot, clown, pirate, mamie, extraterrestre, fantôme."
   ]
 }

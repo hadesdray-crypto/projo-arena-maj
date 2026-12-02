@@ -1,12 +1,10 @@
 {
-  "code": 36,
-  "nom": "1.36",
+  "code": 37,
+  "nom": "1.37",
   "apk": "https://raw.githubusercontent.com/hadesdray-crypto/projo-arena-maj/main/projo-arena.apk",
   "changements": [
-    "Mon clone 3D : une tête en relief faite avec tes photos (face, deux profils, et en plus deux trois quarts). Elle tourne un peu, ouvre la bouche et cligne des yeux.",
-    "Six têtes enregistrées, chacune avec son nom. Les photos restent dans le téléphone.",
-    "Sur chaque photo, l'appli place les points toute seule ; tu les corriges du doigt avec une loupe.",
-    "Faire parler : automatique, micro en direct (tu parles, la bouche suit) ou tes phrases enregistrées (12 places).",
-    "Dix personnages qui parlent : Père Noël, Mère Noël, lutin, bonhomme de neige, robot, clown, pirate, mamie, extraterrestre, fantôme."
+    "Enchaînements (onglet Images) : tu choisis les images à la suite (traîneau, puis neige, puis lutin qui parle…), la durée de chacune, l'ordre, la boucle. Fondu au noir entre deux.",
+    "Actions à heure fixe (onglet Projecteur) : à l'heure choisie, lancer une soirée, un enchaînement, une image, l'aquarium, tout en noir, allumer ou couper la musique.",
+    "Une soirée peut lancer un enchaînement."
   ]
 }

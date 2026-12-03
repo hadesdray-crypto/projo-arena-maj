@@ -1,10 +1,12 @@
 {
-  "code": 37,
-  "nom": "1.37",
+  "code": 38,
+  "nom": "1.38",
   "apk": "https://raw.githubusercontent.com/hadesdray-crypto/projo-arena-maj/main/projo-arena.apk",
   "changements": [
-    "Enchaînements (onglet Images) : tu choisis les images à la suite (traîneau, puis neige, puis lutin qui parle…), la durée de chacune, l'ordre, la boucle. Fondu au noir entre deux.",
-    "Actions à heure fixe (onglet Projecteur) : à l'heure choisie, lancer une soirée, un enchaînement, une image, l'aquarium, tout en noir, allumer ou couper la musique.",
-    "Une soirée peut lancer un enchaînement."
+    "Tablettes peu puissantes (Nexus 7, Logicom, Archos) : mode tablette légère tout seul (image plus légère, moins d'images par seconde quand personne ne touche).",
+    "Protection chaleur : si la batterie chauffe, l'appli ralentit d'elle-même puis reprend quand ça refroidit.",
+    "Écran de la tablette baissé quand elle projette et qu'on ne la touche pas (réglable dans Projecteur).",
+    "Marche dès Android 6.",
+    "Le clone 3D charge ses photos seulement quand il en a besoin : moins de mémoire."
   ]
 }

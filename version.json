@@ -1,12 +1,11 @@
 {
-  "code": 38,
-  "nom": "1.38",
+  "code": 39,
+  "nom": "1.39",
   "apk": "https://raw.githubusercontent.com/hadesdray-crypto/projo-arena-maj/main/projo-arena.apk",
   "changements": [
-    "Tablettes peu puissantes (Nexus 7, Logicom, Archos) : mode tablette légère tout seul (image plus légère, moins d'images par seconde quand personne ne touche).",
-    "Protection chaleur : si la batterie chauffe, l'appli ralentit d'elle-même puis reprend quand ça refroidit.",
-    "Écran de la tablette baissé quand elle projette et qu'on ne la touche pas (réglable dans Projecteur).",
-    "Marche dès Android 6.",
-    "Le clone 3D charge ses photos seulement quand il en a besoin : moins de mémoire."
+    "Peut tourner des semaines sans s'arrêter : la mémoire ne grimpe plus quand l'image part au projecteur (essai de 4 h 30 sur tablette 1 Go : mémoire stable).",
+    "Animations toujours fluides même après des semaines allumée.",
+    "Ménage automatique de la mémoire sur les vieilles tablettes (Android 7 et avant).",
+    "Manettes : la liste des téléphones connus ne grossit plus sans fin."
   ]
 }
